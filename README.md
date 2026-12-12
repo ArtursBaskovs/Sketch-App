@@ -1,14 +1,24 @@
-# This project is in its early stage
+# Sketch App (work in progress)
 
-Planning on developing webb application where user can sketch from references in canva.
-There will be different mode user will be able to choose from. For example "Fast Skethcing", where user will get a reference image and limited time to sketch it, then recieve next image. And after there will be other sketcing modes with different rules.
+A web app for practicing sketching from reference images. The idea: choose a mode, get a reference image and draw it on the canvas, for example "Speed Sketch" with a time limit per image.
 
 <img width="1443" height="925" alt="image" src="https://github.com/user-attachments/assets/40eb8fee-d49e-43cc-bb31-7ada4d581117" />
 
-# Planned stack
+## Stack
 
-React, TypeScript, SCSS/TailwindCSS, Vite, Node.js, Framer Motion
+Frontend: React, TypeScript, Redux Toolkit, Konva, React Query, Tailwind CSS / SCSS, Vite
+Backend: Node.js, Express, TypeScript, Firebase Firestore
 
-# Current progress
+## Done
 
-I have menu, drawing canvas with necessery drawing tools. Started with REST API for reference image requests
+- Menu with sketching modes (Speed Sketch page is implemented)
+- Drawing canvas on Konva: round, square and line brushes, brush size, color picker and palette, eraser
+- Undo / redo (Ctrl+Z / Ctrl+Y) and keyboard shortcuts ([ and ] for brush size, B / E for brush / eraser)
+- Tool state in Redux Toolkit; debounced brush settings to avoid re-rendering the whole UI
+- REST API for reference images: add an image with tags, get random images by tag (API key check, error handling)
+- Speed Sketch page loads a reference image from the API
+
+## Planned
+
+- Timer and next image for Speed Sketch
+- Other modes: Limited Strokes, Memory Reference, One Line, Random Prompt
