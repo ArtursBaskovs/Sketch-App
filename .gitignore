@@ -2,3 +2,4 @@ node_modules/
 dist/
 *.psd
 server/src/db/serviceAccountKey.json
+.env
